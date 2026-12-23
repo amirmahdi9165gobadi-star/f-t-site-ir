@@ -3,121 +3,360 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>انواع فعل فارسی | آموزش جامع دستور زبان</title>
-  <meta name="description" content="آموزش کامل و دسته‌بندی‌شده انواع فعل در زبان فارسی شامل فعل ماضی، مضارع، آینده، امر، لازم، متعدی، معلوم، مجهول، ساده، پیشوندی و مرکب به همراه مثال.">
-  <meta name="keywords" content="انواع فعل فارسی, دستور زبان فارسی, فعل ماضی, فعل مضارع, فعل امر, فعل لازم و متعدی, فعل معلوم و مجهول">
+  <title>انواع فعل فارسی | آموزش جامع ساختار، زمان، شخص و شمار، وجه، صرف‌کن و آزمون</title>
+  <meta name="description" content="آموزش جامع و تعاملی انواع فعل در زبان فارسی: ساختار (ساده، پیشوندی، مرکب)، زمان‌ها، شخص و شمار، کاربرد و وجه، صرف‌کن سریع آنلاین و آزمون تستی.">
+  <meta name="keywords" content="انواع فعل فارسی, دستور زبان فارسی, فعل ساده, فعل مرکب, فعل پیشوندی, زمان فعل, شخص و شمار, وجه فعل, صرف فعل فارسی, آزمون فعل">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="/feel/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-
   <meta property="og:type" content="article">
   <meta property="og:title" content="انواع فعل فارسی | آموزش جامع دستور زبان">
-  <meta property="og:description" content="آشنایی با انواع فعل در زبان فارسی بر اساس زمان، ساختار، گذرا بودن و نسبت به فاعل همراه با مثال‌های کاربردی.">
+  <meta property="og:description" content="مرجع کامل ساختار، زمان‌ها، شخص و شمار، کاربرد و وجه فعل فارسی به همراه صرف‌کن سریع و آزمون تعاملی.">
   <meta property="og:url" content="/feel/">
   <meta property="og:image" content="/og-image.svg">
   <meta property="og:locale" content="fa_IR">
-
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="انواع فعل فارسی | آموزش جامع دستور زبان">
-  <meta name="twitter:description" content="آموزش کامل انواع فعل فارسی با دسته‌بندی روشن و مثال‌های کاربردی.">
+  <meta name="twitter:description" content="آموزش کامل انواع فعل فارسی همراه با صرف‌کن سریع و آزمون.">
   <meta name="twitter:image" content="/og-image.svg">
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "انواع فعل فارسی | آموزش جامع دستور زبان",
+    "description": "آموزش جامع ساختار، زمان‌ها، شخص و شمار، کاربرد و وجه فعل فارسی به همراه صرف‌کن سریع و آزمون",
+    "inLanguage": "fa-IR",
+    "mainEntityOfPage": "/feel/"
+  }
+  </script>
   <style>
     :root {
       color-scheme: light dark;
       --bg: #0f172a;
       --card: #1e293b;
+      --card-2: #162032;
       --text: #f8fafc;
-      --muted: #cbd5e1;
+      --muted: #94a3b8;
       --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --warn: #f59e0b;
+      --err: #ef4444;
       --border: #334155;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: Tahoma, Vazirmatn, sans-serif;
+      font-family: Tahoma, "Vazirmatn", Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.8;
-      padding: 24px 16px;
-    }
-    main {
-      max-width: 860px;
-      margin: 0 auto;
+      line-height: 1.85;
     }
     header {
-      margin-bottom: 24px;
-      padding-bottom: 16px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
       border-bottom: 1px solid var(--border);
+      padding: 2rem 1rem;
+      text-align: center;
     }
-    h1 { font-size: 1.8rem; margin: 0 0 8px; color: var(--accent); }
-    h2 { font-size: 1.25rem; margin: 0 0 10px; color: var(--accent); }
-    p { color: var(--muted); margin: 0 0 12px; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px 20px;
-      margin-bottom: 16px;
+    header h1 { margin: 0 0 .5rem; font-size: clamp(1.5rem, 3.5vw, 2.3rem); color: var(--accent); }
+    header p { margin: 0 auto 1rem; max-width: 720px; color: var(--muted); }
+    nav.toc {
+      display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center;
+      margin-top: 1rem;
     }
-    ul { margin: 0; padding-right: 20px; }
-    li { margin-bottom: 8px; }
-    strong { color: var(--text); }
-    .back-link {
-      display: inline-block;
-      margin-top: 12px;
-      padding: 10px 18px;
-      background: var(--accent);
-      color: #0f172a;
-      text-decoration: none;
-      border-radius: 8px;
-      font-weight: bold;
+    nav.toc a {
+      background: var(--card); color: var(--text); text-decoration: none;
+      padding: .35rem .8rem; border-radius: 999px; border: 1px solid var(--border);
+      font-size: .9rem;
     }
+    nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+    main { max-width: 1020px; margin: 0 auto; padding: 1.5rem 1rem 3rem; display: grid; gap: 1.5rem; }
+    section {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 1.25rem 1.4rem;
+    }
+    h2 { margin-top: 0; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: .45rem; font-size: 1.3rem; }
+    h3 { color: #e2e8f0; margin-bottom: .4rem; font-size: 1.05rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .9rem; }
+    .box {
+      background: var(--card-2); border: 1px solid var(--border); border-radius: 10px;
+      padding: .9rem 1rem;
+    }
+    .tag { display: inline-block; background: rgba(56,189,248,.15); color: var(--accent); padding: .1rem .55rem; border-radius: 6px; font-size: .82rem; margin-left: .35rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: .6rem; font-size: .94rem; }
+    th, td { border: 1px solid var(--border); padding: .5rem .65rem; text-align: right; }
+    th { background: var(--card-2); color: var(--accent); }
+    .controls { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1rem; align-items: center; }
+    select, button {
+      background: var(--card-2); color: var(--text); border: 1px solid var(--border);
+      padding: .55rem .85rem; border-radius: 8px; font-family: inherit; font-size: .95rem;
+    }
+    button { background: var(--accent); color: #0f172a; font-weight: bold; cursor: pointer; border: none; }
+    button:hover { opacity: .92; }
+    button.secondary { background: var(--card-2); color: var(--text); border: 1px solid var(--border); }
+    .quiz-q { background: var(--card-2); border: 1px solid var(--border); border-radius: 10px; padding: 1rem; margin-bottom: .9rem; }
+    .quiz-opts { display: grid; gap: .45rem; margin-top: .5rem; }
+    .quiz-opts label {
+      display: flex; align-items: center; gap: .5rem; padding: .45rem .7rem;
+      border: 1px solid var(--border); border-radius: 8px; cursor: pointer;
+    }
+    .quiz-opts label:hover { border-color: var(--accent); }
+    .result-ok { color: var(--accent-2); font-weight: bold; }
+    .result-err { color: var(--err); font-weight: bold; }
+    footer { text-align: center; padding: 1.5rem 1rem; color: var(--muted); border-top: 1px solid var(--border); }
+    footer a { color: var(--accent); text-decoration: none; }
   </style>
 </head>
 <body>
+  <header>
+    <h1>انواع فعل در زبان فارسی</h1>
+    <p>آموزش کامل و کاربردی ساختار، زمان‌ها، شخص و شمار، کاربرد و وجه فعل فارسی به همراه صرف‌کن سریع و آزمون تستی</p>
+    <nav class="toc" aria-label="فهرست بخش‌ها">
+      <a href="/">صفحه اصلی</a>
+      <a href="#structure">ساختار فعل</a>
+      <a href="#tenses">زمان‌ها</a>
+      <a href="#person">شخص و شمار</a>
+      <a href="#mood-voice">کاربرد و وجه</a>
+      <a href="#conjugator">صرف‌کن سریع</a>
+      <a href="#quiz">آزمون</a>
+    </nav>
+  </header>
+
   <main>
-    <header>
-      <h1>انواع فعل در زبان فارسی</h1>
-      <p>فعل کلمه‌ای است که بر انجام کار، روی دادن حالت یا پذیرفتن حالتی در یکی از زمان‌های گذشته، حال یا آینده دلالت می‌کند.</p>
-    </header>
-
-    <section class="card">
-      <h2>۱. انواع فعل بر اساس زمان و وجه</h2>
-      <ul>
-        <li><strong>فعل ماضی (گذشته):</strong> انجام کار یا حالتی در زمان گذشته را نشان می‌دهد؛ مانند: ماضی ساده (رفت)، ماضی استمراری (می‌رفت)، ماضی نقلی (رفته است)، ماضی بعید (رفته بود)، ماضی التزامی (رفته باشد) و ماضی مستمر (داشت می‌رفت).</li>
-        <li><strong>فعل مضارع (حال):</strong> بیانگر انجام کار در زمان حال یا آینده نزدیک است؛ مانند: مضارع اخباری (می‌رود)، مضارع التزامی (برود) و مضارع مستمر (دارد می‌رود).</li>
-        <li><strong>فعل آینده (مستقبل):</strong> کاری را نشان می‌دهد که در زمان آینده انجام خواهد شد؛ مانند: خواهد رفت، خواهم نوشت.</li>
-        <li><strong>فعل امر و نهی:</strong> برای درخواست انجام یا انجام ندادن کاری به کار می‌روند؛ مانند: برو، بنویس (امر) و مرو، منویس (نهی).</li>
-      </ul>
+    <section id="structure">
+      <h2>۱. انواع فعل از نظر ساختار</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>فعل ساده</h3>
+          <p>از یک واژه مستقل (بن + شناسه) ساخته می‌شود.</p>
+          <p><span class="tag">مثال</span> رفتم، می‌نویسد، خوانده است</p>
+        </div>
+        <div class="box">
+          <h3>فعل پیشوندی</h3>
+          <p>از یک پیشوند (بر، در، باز، فرو، وا، فرا) + فعل ساده ساخته می‌شود.</p>
+          <p><span class="tag">مثال</span> برگشت، دریافت، بازخرید، فروریخت</p>
+        </div>
+        <div class="box">
+          <h3>فعل مرکب</h3>
+          <p>از یک جزء غیرفعلی (اسم، صفت، قید) + فعل ساده همیار ساخته می‌شود.</p>
+          <p><span class="tag">مثال</span> کمک کرد، پنهان شد، گوش داد</p>
+        </div>
+        <div class="box">
+          <h3>فعل پیشوندی-مرکب و کنایی</h3>
+          <p>ترکیب جزء غیرفعلی و فعل پیشوندی یا ساخت‌های کنایی.</p>
+          <p><span class="tag">مثال</span> سر برآورد، به یاد آورد، دل بست</p>
+        </div>
+      </div>
     </section>
 
-    <section class="card">
-      <h2>۲. انواع فعل بر اساس ساختار</h2>
-      <ul>
-        <li><strong>فعل ساده:</strong> تنها از یک واژه ساخته می‌شود؛ مانند: آمد، خورد، نوشت.</li>
-        <li><strong>فعل پیشوندی:</strong> از یک پیشوند و یک فعل ساده تشکیل می‌شود؛ مانند: برگشت، برداشت، درگذشت.</li>
-        <li><strong>فعل مرکب:</strong> از ترکیب یک اسم، صفت یا قید با یک فعل ساده (همکرد) ساخته می‌شود؛ مانند: کار کرد، خوشحال شد، یاد گرفت.</li>
-      </ul>
+    <section id="tenses">
+      <h2>۲. زمان‌های فعل فارسی</h2>
+      <table>
+        <thead>
+          <tr><th>زمان</th><th>ساختار</th><th>مثال (مصدر: نوشتن)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>گذشته ساده</td><td>بن ماضی + شناسه</td><td>نوشتم</td></tr>
+          <tr><td>گذشته استمراری</td><td>می + بن ماضی + شناسه</td><td>می‌نوشتم</td></tr>
+          <tr><td>گذشته نقلی</td><td>بن ماضی + ه + شناسه نقلی</td><td>نوشته‌ام</td></tr>
+          <tr><td>گذشته بعید</td><td>بن ماضی + ه + بودم...</td><td>نوشته بودم</td></tr>
+          <tr><td>گذشته ملموس</td><td>داشتم + می‌نوشتم</td><td>داشتم می‌نوشتم</td></tr>
+          <tr><td>گذشته التزامی</td><td>بن ماضی + ه + باشم...</td><td>نوشته باشم</td></tr>
+          <tr><td>حال اخباری</td><td>می + بن مضارع + شناسه</td><td>می‌نویسم</td></tr>
+          <tr><td>حال التزامی</td><td>بـ + بن مضارع + شناسه</td><td>بنویسم</td></tr>
+          <tr><td>حال ملموس</td><td>دارم + می‌نویسم</td><td>دارم می‌نویسم</td></tr>
+          <tr><td>آینده</td><td>خواهم + بن ماضی</td><td>خواهم نوشت</td></tr>
+        </tbody>
+      </table>
     </section>
 
-    <section class="card">
-      <h2>۳. انواع فعل بر اساس نیاز به مفعول</h2>
-      <ul>
-        <li><strong>فعل لازم (ناگذر):</strong> برای کامل شدن معنای جمله به مفعول نیازی ندارد؛ مانند: خوابید، خندید، آمد.</li>
-        <li><strong>فعل متعدی (گذرا):</strong> معنای آن با مفعول کامل می‌شود؛ مانند: خرید، نوشت، شکست (کتاب را خرید).</li>
-      </ul>
+    <section id="person">
+      <h2>۳. شخص و شمار در فعل فارسی</h2>
+      <p>فعل فارسی بر پایه سه شخص (اول، دوم، سوم) و دو شمار (مفرد، جمع) در ۶ صیغه صرف می‌شود:</p>
+      <table>
+        <thead>
+          <tr><th>شخص و شمار</th><th>ضمیر</th><th>شناسه ماضی</th><th>شناسه مضارع</th><th>مثال (رفتن)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>اول شخص مفرد</td><td>من</td><td>ـَم</td><td>ـَم</td><td>رفتم / می‌روم</td></tr>
+          <tr><td>دوم شخص مفرد</td><td>تو</td><td>ـی</td><td>ـی</td><td>رفتی / می‌روی</td></tr>
+          <tr><td>سوم شخص مفرد</td><td>او</td><td>—</td><td>ـَد</td><td>رفت / می‌رود</td></tr>
+          <tr><td>اول شخص جمع</td><td>ما</td><td>ـیم</td><td>ـیم</td><td>رفتیم / می‌رویم</td></tr>
+          <tr><td>دوم شخص جمع</td><td>شما</td><td>ـید</td><td>ـید</td><td>رفتید / می‌روید</td></tr>
+          <tr><td>سوم شخص جمع</td><td>ایشان / آن‌ها</td><td>ـَند</td><td>ـَند</td><td>رفتند / می‌روند</td></tr>
+        </tbody>
+      </table>
     </section>
 
-    <section class="card">
-      <h2>۴. انواع فعل بر اساس نسبت به فاعل</h2>
-      <ul>
-        <li><strong>فعل معلوم:</strong> فاعل (انجام‌دهنده کار) در جمله مشخص است؛ مانند: علی نامه را نوشت.</li>
-        <li><strong>فعل مجهول:</strong> فاعل در جمله ذکر نمی‌شود و مفعول جای آن را می‌گیرد؛ مانند: نامه نوشته شد.</li>
-      </ul>
+    <section id="mood-voice">
+      <h2>۴. کاربرد و وجه، گذرایی و جهت فعل</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>وجه‌های فعل</h3>
+          <ul>
+            <li><strong>اخباری:</strong> بیان وقوع قطعی عمل (می‌خواند، رفت).</li>
+            <li><strong>التزامی:</strong> بیان آرزو، شک، شرط یا هدف (باید برود، اگر بیاید).</li>
+            <li><strong>امری:</strong> بیان دستور یا خواهش (بخوان، بنویسید).</li>
+            <li><strong>دعایی:</strong> بیان دعا و نفرین (باد، مباد، زنده باد).</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>لازم و متعدی (گذرایی)</h3>
+          <ul>
+            <li><strong>لازم (ناگذر):</strong> به مفعول نیاز ندارد (خوابید، آمد).</li>
+            <li><strong>متعدی (گذرا):</strong> به مفعول نیاز دارد (کتاب را خواند).</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>معلوم و مجهول (جهت)</h3>
+          <ul>
+            <li><strong>معلوم:</strong> فاعل مشخص است (نویسنده نامه را نوشت).</li>
+            <li><strong>مجهول:</strong> مفعول به جای نهاد می‌آید + «شدن» (نامه نوشته شد).</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <a class="back-link" href="/">بازگشت به صفحه اصلی</a>
+    <section id="conjugator">
+      <h2>۵. صرف‌کن سریع فعل فارسی</h2>
+      <div class="controls">
+        <label for="verbSel">مصدر:</label>
+        <select id="verbSel">
+          <option value="raftan">رفتن (بن ماضی: رفت / مضارع: رو)</option>
+          <option value="neveshtan">نوشتن (بن ماضی: نوشت / مضارع: نویس)</option>
+          <option value="khandan">خواندن (بن ماضی: خواند / مضارع: خوان)</option>
+          <option value="goftan">گفتن (بن ماضی: گفت / مضارع: گو)</option>
+          <option value="didan">دیدن (بن ماضی: دید / مضارع: بین)</option>
+          <option value="sakhtan">ساختن (بن ماضی: ساخت / مضارع: ساز)</option>
+        </select>
+        <label for="tenseSel">زمان و وجه:</label>
+        <select id="tenseSel">
+          <option value="past_simple">گذشته ساده</option>
+          <option value="past_cont">گذشته استمراری</option>
+          <option value="past_perf">گذشته نقلی</option>
+          <option value="past_plu">گذشته بعید</option>
+          <option value="pres_ind">حال اخباری</option>
+          <option value="pres_sub">حال التزامی</option>
+          <option value="future">آینده</option>
+          <option value="imperative">امر (مفرد و جمع)</option>
+        </select>
+      </div>
+      <table>
+        <thead><tr><th>شخص و شمار</th><th>شکل صرف‌شده</th></tr></thead>
+        <tbody id="conjBody"></tbody>
+      </table>
+    </section>
+
+    <section id="quiz">
+      <h2>۶. آزمون کوتاه انواع فعل فارسی</h2>
+      <div id="quizBox"></div>
+      <div class="controls">
+        <button type="button" id="checkQuiz">بررسی پاسخ‌ها</button>
+        <button type="button" id="resetQuiz" class="secondary">شروع مجدد</button>
+        <span id="quizScore" aria-live="polite"></span>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <p><a href="/">بازگشت به صفحه اصلی</a> | آموزش دستور زبان فارسی</p>
+  </footer>
+
+  <script>
+    (function () {
+      var origin = "https://" + "f.t-site.ir";
+      var can = document.querySelector('link[rel="canonical"]');
+      if (can) can.href = origin + "/feel/";
+      var og = document.querySelector('meta[property="og:url"]');
+      if (og) og.content = origin + "/feel/";
+
+      var verbs = {
+        raftan: { past: "رفت", pres: "رو", imp: "رو" },
+        neveshtan: { past: "نوشت", pres: "نویس", imp: "نویس" },
+        khandan: { past: "خواند", pres: "خوان", imp: "خوان" },
+        goftan: { past: "گفت", pres: "گو", imp: "گو" },
+        didan: { past: "دید", pres: "بین", imp: "بین" },
+        sakhtan: { past: "ساخت", pres: "ساز", imp: "ساز" }
+      };
+      var persons = ["اول شخص مفرد (من)", "دوم شخص مفرد (تو)", "سوم شخص مفرد (او)", "اول شخص جمع (ما)", "دوم شخص جمع (شما)", "سوم شخص جمع (ایشان)"];
+      var pastEnd = ["م", "ی", "", "یم", "ید", "ند"];
+      var presEnd = ["م", "ی", "د", "یم", "ید", "ند"];
+      var perfEnd = ["ام", "ای", "است", "ایم", "اید", "اند"];
+      var budEnd = ["بودم", "بودی", "بود", "بودیم", "بودید", "بودند"];
+      var khahEnd = ["خواهم", "خواهی", "خواهد", "خواهیم", "خواهید", "خواهند"];
+
+      function renderConj() {
+        var v = verbs[document.getElementById("verbSel").value];
+        var t = document.getElementById("tenseSel").value;
+        var tbody = document.getElementById("conjBody");
+        tbody.innerHTML = "";
+        if (t === "imperative") {
+          var rows = [
+            ["دوم شخص مفرد (تو)", "ب" + v.imp],
+            ["دوم شخص جمع (شما)", "ب" + v.imp + "ید"]
+          ];
+          rows.forEach(function (r) {
+            tbody.innerHTML += "<tr><td>" + r[0] + "</td><td>" + r[1] + "</td></tr>";
+          });
+          return;
+        }
+        for (var i = 0; i < 6; i++) {
+          var form = "";
+          if (t === "past_simple") form = v.past + pastEnd[i];
+          else if (t === "past_cont") form = "می‌" + v.past + pastEnd[i];
+          else if (t === "past_perf") form = v.past + "ه‌" + perfEnd[i];
+          else if (t === "past_plu") form = v.past + "ه " + budEnd[i];
+          else if (t === "pres_ind") form = "می‌" + v.pres + presEnd[i];
+          else if (t === "pres_sub") form = "ب" + v.pres + presEnd[i];
+          else if (t === "future") form = khahEnd[i] + " " + v.past;
+          tbody.innerHTML += "<tr><td>" + persons[i] + "</td><td>" + form + "</td></tr>";
+        }
+      }
+      document.getElementById("verbSel").addEventListener("change", renderConj);
+      document.getElementById("tenseSel").addEventListener("change", renderConj);
+      renderConj();
+
+      var questions = [
+        { q: "۱. فعل «برگشتند» از نظر ساختار چه نوع فعلی است؟", opts: ["ساده", "پیشوندی", "مرکب", "کنایی"], ans: 1 },
+        { q: "۲. زمان فعل «نوشته بودم» چیست؟", opts: ["گذشته نقلی", "گذشته استمراری", "گذشته بعید", "آینده"], ans: 2 },
+        { q: "۳. فعل «می‌روید» مربوط به کدام شخص و شمار است؟", opts: ["اول شخص جمع", "دوم شخص جمع", "سوم شخص جمع", "دوم شخص مفرد"], ans: 1 },
+        { q: "۴. فعل «بنویس» در کدام وجه قرار دارد؟", opts: ["اخباری", "التزامی", "امری", "دعایی"], ans: 2 },
+        { q: "۵. کدام گزینه فعل مجهول است؟", opts: ["در را باز کرد", "نامه نوشته شد", "کتاب را خواندم", "به خانه رفت"], ans: 1 }
+      ];
+
+      function buildQuiz() {
+        var box = document.getElementById("quizBox");
+        box.innerHTML = "";
+        document.getElementById("quizScore").textContent = "";
+        questions.forEach(function (item, idx) {
+          var div = document.createElement("div");
+          div.className = "quiz-q";
+          var html = "<div><strong>" + item.q + "</strong></div><div class='quiz-opts'>";
+          item.opts.forEach(function (opt, oIdx) {
+            html += "<label><input type='radio' name='q" + idx + "' value='" + oIdx + "'> " + opt + "</label>";
+          });
+          html += "</div><div id='fb" + idx + "'></div>";
+          div.innerHTML = html;
+          box.appendChild(div);
+        });
+      }
+      buildQuiz();
+
+      document.getElementById("checkQuiz").addEventListener("click", function () {
+        var score = 0;
+        questions.forEach(function (item, idx) {
+          var sel = document.querySelector("input[name='q" + idx + "']:checked");
+          var fb = document.getElementById("fb" + idx);
+          if (sel && Number(sel.value) === item.ans) {
+            score++;
+            fb.innerHTML = "<span class='result-ok'>صحیح!</span>";
+          } else {
+            fb.innerHTML = "<span class='result-err'>نادرست (پاسخ صحیح: " + item.opts[item.ans] + ")</span>";
+          }
+        });
+        document.getElementById("quizScore").textContent = "امتیاز شما: " + score + " از " + questions.length;
+      });
+      document.getElementById("resetQuiz").addEventListener("click", buildQuiz);
+    })();
+  </script>
 </body>
 </html>
